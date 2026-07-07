@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Saisie Article</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:900px;
+    margin:30px auto;
+    border:2px solid #b38b3d;
+    background:white;
+    padding:20px;
+}
+
+h2{
+    color:#b38b3d;
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+}
+
+td{
+    padding:7px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input[type=text],
+input[type=number],
+input[type=date],
+select,
+textarea{
+    width:220px;
+    padding:5px;
+}
+
+textarea{
+    height:70px;
+    resize:none;
+}
+
+.buttons{
+    margin-top:20px;
+    text-align:center;
+}
+
+button{
+    padding:8px 20px;
+    margin:5px;
+    font-size:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Saisie Article</h2>
+
+<form action="traitement.php" method="post">
+
+<table>
+
+<tr>
+
+<td><label>Numéro du bordereau :</label></td>
+<td>
+<select name="bordereau">
+<option>23918074</option>
+</select>
+</td>
+
+<td><label>Nature impôt :</label></td>
+<td>
+<select name="nature">
+<option>Impôt des patentes</option>
+<option>TVA</option>
+<option>IR</option>
+<option>IS</option>
+</select>
+</td>
+
+</tr>
+
+<tr>
+
+<td><label>Numéro de l'article :</label></td>
+<td><input type="text" name="article" value="827190"></td>
+
+<td><label>Rubrique Budgétaire :</label></td>
+<td>
+<select name="rubrique">
+<option>Impôt des patentes</option>
+<option>TVA</option>
+<option>IR</option>
+</select>
+</td>
+
+</tr>
+
+<tr>
+
+<td><label>Type article :</label></td>
+<td>
+<select name="typeArticle">
+<option>Ordre de recette</option>
+<option>Titre d'annulation</option>
+</select>
+</td>
+
+<td></td>
+<td><input type="text"></td>
+
+</tr>
+
+<tr>
+
+<td><label>Date prise en charge :</label></td>
+<td><input type="text" value="02/05/2008"></td>
+
+<td><label>Type contribuable :</label></td>
+<td>
+<select name="typeContribuable">
+<option>Physique</option>
+<option>Morale</option>
+</select>
+</td>
+
+</tr>
+
+<tr>
+
+<td><label>Date exigibilité :</label></td>
+<td><input type="text" value="02/06/2008"></td>
+
+<td><label>ID Contribuable :</label></td>
+<td>
+<select>
+<option>R279819</option>
+</select>
+</td>
+
+</tr>
+
+<tr>
+
+<td><label>Date de valeur :</label></td>
+<td><input type="text" value="02/05/2008"></td>
+
+<td rowspan="2" valign="top">
+<label>Motif</label>
+</td>
+
+<td rowspan="2">
+<textarea name="motif"></textarea>
+</td>
+
+</tr>
+
+<tr>
+
+<td><label>Date émission :</label></td>
+<td><input type="text" value="20/04/2008"></td>
+
+</tr>
+
+<tr>
+
+<td><label>Droits simples :</label></td>
+<td><input type="number" name="droits"></td>
+
+<td><label>Personne en charge :</label></td>
+<td>
+<select>
+<option>BELKASSAM</option>
+<option>AHMED</option>
+<option>MOHAMED</option>
+</select>
+</td>
+
+</tr>
+
+<tr>
+
+<td><label>Montant total :</label></td>
+<td><input type="number" name="montant"></td>
+
+<td></td>
+<td></td>
+
+</tr>
+
+</table>
+
+<div class="buttons">
+
+<button type="submit">Enregistrer</button>
+
+<button type="reset">Annuler</button>
+
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
