@@ -79,18 +79,18 @@ button{
 
 <td><label>Numéro du bordereau :</label></td>
 <td>
-<select name="bordereau">
-<option>23918074</option>
+<select name="id_bordereau">
+    <option value="23918074">23918074</option>
 </select>
 </td>
 
 <td><label>Nature impôt :</label></td>
 <td>
-<select name="nature">
-<option>Impôt des patentes</option>
-<option>TVA</option>
-<option>IR</option>
-<option>IS</option>
+<select name="code_impot">
+    <option value="1">Impôt des patentes</option>
+    <option value="2">TVA</option>
+    <option value="3">IR</option>
+    <option value="4">IS</option>
 </select>
 </td>
 
@@ -130,13 +130,14 @@ button{
 <tr>
 
 <td><label>Date prise en charge :</label></td>
-<td><input type="text" value="02/05/2008"></td>
+<td><input type="date" name="date_prise_charge">
 
 <td><label>Type contribuable :</label></td>
 <td>
-<select name="typeContribuable">
-<option>Physique</option>
-<option>Morale</option>
+<select name="type_contribuable" required>
+    <option value="" selected disabled>-- Sélectionner --</option>
+    <option value="Physique">Physique</option>
+    <option value="Morale">Morale</option>
 </select>
 </td>
 
@@ -145,12 +146,12 @@ button{
 <tr>
 
 <td><label>Date exigibilité :</label></td>
-<td><input type="text" value="02/06/2008"></td>
+<td><input type="date" name="date_exigibilite">
 
 <td><label>ID Contribuable :</label></td>
 <td>
-<select>
-<option>R279819</option>
+<select name="id_contribuable" required>
+    <option value="" selected disabled>-- Sélectionner --</option>
 </select>
 </td>
 
@@ -159,7 +160,7 @@ button{
 <tr>
 
 <td><label>Date de valeur :</label></td>
-<td><input type="text" value="02/05/2008"></td>
+<td><input type="date" name="date_valeur">
 
 <td rowspan="2" valign="top">
 <label>Motif</label>
@@ -174,7 +175,7 @@ button{
 <tr>
 
 <td><label>Date émission :</label></td>
-<td><input type="text" value="20/04/2008"></td>
+<td><input type="date" name="date_emission"></td>
 
 </tr>
 
@@ -185,10 +186,11 @@ button{
 
 <td><label>Personne en charge :</label></td>
 <td>
-<select>
-<option>BELKASSAM</option>
-<option>AHMED</option>
-<option>MOHAMED</option>
+<select name="id_personne">
+    <option value="1">BELKASSAM</option>
+    <option value="2">AHMED</option>
+    <option value="3">MOHAMED</option>
+    <optin value ="4"> AUTRE </optin>
 </select>
 </td>
 
